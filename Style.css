@@ -1,0 +1,251 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+   
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    color: #263248;
+    line-height: 1.7;
+    
+}
+
+body {
+
+    background-image: url("images/fond 6.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/*HEADER*/
+
+nav {
+   
+    height: 70px;
+    background-color: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+nav a{
+    text-decoration: none;
+    display: inline-block;
+    color: rgb(27, 31, 86);
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    
+}
+
+nav a:visited{
+    color: #052441;
+    
+}
+
+nav a:hover{
+    color: rgb(54, 87, 170);
+    background: linear-gradient(135deg, #1e6091, #154360);
+    transform: translateY(-4px);
+    box-shadow: 0 7px 15px rgba(30, 96, 145, 0.4);
+    color: white;
+}
+
+
+.about-section{
+    background-image: url("images/AR-section.jpg");
+    margin: 35px auto;
+    padding: 35px;
+    width: 85%;
+    max-width: 1100px;
+    border: 1px solid #dbe3ef;
+    border-radius: 10px;
+
+}
+
+/*MAIN*/
+
+div img {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 100px;
+    border: 5px solid #e84393; /*#e0f2fe;*/
+    margin: 20px;
+    
+}
+
+P{
+    color: #ffffff;
+    font-family:Verdana, Geneva, Tahoma, sans-serif ;
+    margin: 50px;
+}
+
+/*Partie projet*/
+
+#Projets{
+    background-image: url("images/project.jpeg");
+    margin: 35px auto;
+    padding: 35px;
+    width: 85%;
+    max-width: 1100px;
+    border: 1px solid #dbe3ef;
+    border-radius: 10px;
+    
+}
+
+/*Tableau*/
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    color: #ffffff;
+}
+
+th {
+    background-color: #ffffff;
+    color: #e84393;
+    padding : 15px;
+}
+
+td {
+    padding: 15px;
+    border: 1px solid #dbe3ef;
+}
+
+table td a {
+    color: #ffffff;
+    text-decoration: none;
+    
+}
+/*PARTIE PRESENTATION*/
+
+#resume{
+    background-image: url("images/AR-section.jpg");
+    margin: 35px auto;
+    padding: 35px;
+    width: 85%;
+    max-width: 1100px;
+    border: 1px solid #dbe3ef;
+    border-radius: 10px;
+}
+
+#resume h2{
+    border-bottom: 3px solid #f0e80c;
+}
+
+
+h1 {
+    color:  #f0e80c;
+    font-size: 36px;
+    margin-bottom: 20px;
+    
+}
+
+
+
+h2 {
+    color: #f0e80c;
+    font-size: 27px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #e84393;
+    display: inline-block;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #172554;
+    margin: 20px 0;
+}
+
+#resume h3 a{
+    display: inline-block;
+    color: #e84393;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#resume h3 a:hover {
+    background: linear-gradient(135deg, #1e6091, #154360);
+    transform: translateY(-4px);
+    box-shadow: 0 7px 15px rgba(30, 96, 145, 0.4);
+    color: white;
+}
+
+#resume {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/*CONTACT*/
+
+#contact{
+    background-image: url("images/AR-section.jpg");
+    margin: 35px auto;
+    padding: 35px;
+    width: 85%;
+    max-width: 1100px;
+    border: 1px solid #dbe3ef;
+    border-radius: 10px;
+
+}
+
+.formulaire {
+    max-width: 450px;
+    margin:none;
+    padding: 25px;
+    background: #f0e80c;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.formulaire label {
+    font-weight: bold;
+    color: #1e3a5f;
+}
+
+.formulaire input,
+.formulaire textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.formulaire input:focus,
+.formulaire textarea:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+.formulaire input[type="submit"] {
+    background:#e84393  ;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.formulaire input[type="submit"]:hover {
+    background:#154360;
+}
+
+footer p{
+    color:#154360 ;
+}

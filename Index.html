@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <title>Mehdi Portfolio</title>
+    <link rel="stylesheet" href="G:\Projet HTML3\Style.css">
+    
+</head>
+
+<body>
+
+<header>
+    <nav class="navigateur">
+        <a href="#accueil">Accueil</a>
+        <a href="#a-propos">À propos</a>
+        <a href="#Projets">Projets</a>
+        <a href="#resume">CV</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <section id="a-propos" class="about-section">
+
+        <div class="about-image">
+            <img src="G:\Projet HTML1\images\moi.png"
+                 width="170"
+                 alt="Photo de Mehdi">
+        </div>
+
+        <h1>Développeur Logiciel</h1>
+
+        <p class="description">
+             Où innovation, expertise et passion se rencontrent.
+                <br>
+                Depuis plusieurs années, je mets mes compétences en développement
+                logiciel au service de vos projets.
+                <br>
+                Mon objectif est de concevoir et développer des applications
+                et logiciels modernes, performants et sécurisés,<br> tout en
+                transformant vos idées en solutions numériques innovantes,
+                fiables et adaptées à vos besoins.
+        </p>
+
+    </section>
+
+    <section id="Projets">
+
+        <h2>Mes Projets</h2>
+
+        <table>
+
+            <tr>
+                <th>Nom du projet</th>
+                <th>Description</th>
+                <th>Lien</th>
+            </tr>
+
+            <tr>
+                <td>Portfolio</td>
+                <td>Mon premier site personnel</td>
+                <td>
+                    <a href="https://github.com/JRAM-7/HTML1/blob/master/Index.html"
+                       target="_blank">
+                        Voir GitHub
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Site Restaurant</td>
+                <td>Présentation d'un restaurant</td>
+                <td><a href="#">Voir</a></td>
+            </tr>
+
+            <tr>
+                <td>Blog Personnel</td>
+                <td>Partage d'articles et tutoriels</td>
+                <td><a href="#">Voir</a></td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <section id="resume">
+
+        <h2>Résumé</h2>
+
+        <p>Ma Présentation</p>
+
+        <h3>
+            <a href="CV.pdf" target="_blank">Télécharger mon CV</a>
+        </h3>
+
+        <audio controls>
+            <source src="G:\Projet HTML1\Audio\Ma présentation.m4a">
+            Votre navigateur ne supporte pas l'audio.
+        </audio>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>Contact</h2>
+
+        <form action="" method="post" class="formulaire">
+
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" required>
+            <br>
+
+            <label for="prenom">Prénom :</label>
+            <input type="text" id="prenom" name="prenom" required>
+            <br>
+
+            <label for="email">Adresse e-mail :</label>
+            <input type="email" id="email" name="email" required>
+            <br>
+
+            <label for="message">Votre message :</label>
+            <br>
+
+            <textarea id="message" name="message"
+                      rows="5" cols="40" required></textarea>
+            <br>
+
+            <input type="submit" value="Envoyer">
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+
+    <p>
+        <small>
+            Copyright v1 Portfolio 11/2026 - Mehdi 
+         </small>
+    </p>
+
+</footer>
+
+</body>
+</html>
